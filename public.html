@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Smart Transit - Admin Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Admin Dashboard</h2>
+      <div class="small">Control vehicles & send alerts</div>
+    </div>
+
+    <div>
+      <label>Routes: </label>
+      <select id="adminRoute"></select>
+      <button id="sendAlert" class="btn">Send Alert</button>
+      <input id="alertMsg" placeholder="Alert message" style="width:40%; margin-left:8px" />
+    </div>
+
+    <div style="margin-top:12px;">
+      <h4>Vehicles</h4>
+      <div id="adminVehicles"></div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

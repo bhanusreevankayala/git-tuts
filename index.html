@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Smart Transit - Passenger View</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="passenger.js"></script>
+  <script src="api.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Smart Transit — Passenger</h2>
+      <div class="small">Live demo (simulated vehicles)</div>
+    </div>
+
+    <div id="alerts"></div>
+
+    <div>
+      <label>Choose route: </label>
+      <select id="routeSelect"></select>
+      <label style="margin-left:8px">To stop: </label>
+      <select id="toStopSelect"></select>
+      <button id="getETA" class="btn">Get ETA</button>
+    </div>
+
+    <div class="list" id="vehiclesList"></div>
+    <div style="margin-top:12px;">
+      <h4>Live Vehicles</h4>
+      <div id="live"></div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/passenger.js"></script>
+</body>
+</html>
